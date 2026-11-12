@@ -18,6 +18,9 @@
 
 - 🦢 **[Blackswan](https://blackswan.paris)** — Shopify agency crafting premium e-commerce experiences for brands like **Dries Van Noten**, **Martine Cosmetics** & **Hotel Mahfouf**
 - 💰 **[Mon Conseiller Patrimoine](https://monconseillerpatrimoine.com)** — Fintech platform connecting people with certified wealth management advisors across France
+
+## Old Projects
+
 - 📐 **[Pixel Distance](https://pixeldistance.com)** — Find your perfect screen viewing distance — calculator with AR preview
 - 🪟 **[FractalGlass Generator](https://fractalglass-generator.thomastastet.com/)** — Turn any photo into reeded glass — upload, pick a look, fine-tune & export
 
@@ -34,7 +37,6 @@
 - 🚀 **[coolify-mcp](https://github.com/0xtlt/coolify-mcp)** — MCP server for Coolify — control apps, deployments & logs from AI agents [![npm](https://img.shields.io/npm/v/mcp-coolify?style=flat-square)](https://www.npmjs.com/package/mcp-coolify)
 - 🔄 **[coolify-apps-restarter](https://github.com/0xtlt/coolify-apps-restarter)** — Scheduled daily restart for Coolify apps
 - 🪟 **[Vitrail](https://github.com/0xtlt/vitrail)** — macOS window layout manager with global hotkeys [![release](https://img.shields.io/github/v/release/0xtlt/vitrail?style=flat-square)](https://github.com/0xtlt/vitrail/releases) [![homebrew](https://img.shields.io/badge/brew-vitrail-FBB040?style=flat-square&logo=homebrew&logoColor=white)](https://github.com/0xtlt/homebrew-tap)
-- 📎 **[Foldbar](https://github.com/0xtlt/foldbar)** — Tiny Rust macOS menu bar utility to fold away menu bar icons [![release](https://img.shields.io/github/v/release/0xtlt/foldbar?style=flat-square)](https://github.com/0xtlt/foldbar/releases) [![homebrew](https://img.shields.io/badge/brew-foldbar-FBB040?style=flat-square&logo=homebrew&logoColor=white)](https://github.com/0xtlt/homebrew-tap)
 - 🖥️ **[MacTMUX](https://github.com/0xtlt/MacTMUX)** — macOS menu bar utility for tmux sessions, logs & quick controls [![release](https://img.shields.io/github/v/release/0xtlt/MacTMUX?include_prereleases&style=flat-square)](https://github.com/0xtlt/MacTMUX/releases) [![homebrew](https://img.shields.io/badge/brew-mactmux-FBB040?style=flat-square&logo=homebrew&logoColor=white)](https://github.com/0xtlt/homebrew-tap)
 - 🎨 **[tailwindcss-lsp](https://github.com/0xtlt/claude-plugins/tree/main/tailwindcss-lsp)** — Tailwind CSS LSP plugin for Claude Code
 
@@ -45,6 +47,7 @@
 - 🖥️ **[cpanel-node](https://github.com/0xtlt/cpanel-node)** — Node.js library for the cPanel API (11+ stars)
 - ₿ **[mempool_rust](https://github.com/0xtlt/mempool_rust)** — Bitcoin Mempool client in Rust
 - ⚡ **[lnbits_rust](https://github.com/0xtlt/lnbits_rust)** — LNBits client in Rust
+- 📎 **[Foldbar](https://github.com/0xtlt/foldbar)** — Tiny Rust macOS menu bar utility to fold away menu bar icons (archived)
 
 ## What I'm Up To
 

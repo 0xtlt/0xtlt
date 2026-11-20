@@ -38,7 +38,6 @@
 - 🔄 **[coolify-apps-restarter](https://github.com/0xtlt/coolify-apps-restarter)** — Scheduled daily restart for Coolify apps
 - 🪟 **[Vitrail](https://github.com/0xtlt/vitrail)** — macOS window layout manager with global hotkeys [![release](https://img.shields.io/github/v/release/0xtlt/vitrail?style=flat-square)](https://github.com/0xtlt/vitrail/releases) [![homebrew](https://img.shields.io/badge/brew-vitrail-FBB040?style=flat-square&logo=homebrew&logoColor=white)](https://github.com/0xtlt/homebrew-tap)
 - 🖥️ **[MacTMUX](https://github.com/0xtlt/MacTMUX)** — macOS menu bar utility for tmux sessions, logs & quick controls [![release](https://img.shields.io/github/v/release/0xtlt/MacTMUX?include_prereleases&style=flat-square)](https://github.com/0xtlt/MacTMUX/releases) [![homebrew](https://img.shields.io/badge/brew-mactmux-FBB040?style=flat-square&logo=homebrew&logoColor=white)](https://github.com/0xtlt/homebrew-tap)
-- 🎨 **[tailwindcss-lsp](https://github.com/0xtlt/claude-plugins/tree/main/tailwindcss-lsp)** — Tailwind CSS LSP plugin for Claude Code
 
 ### Legacy OSS
 

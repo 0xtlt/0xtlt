@@ -26,6 +26,7 @@
 
 ## Open Source
 
+- 💎 **[Prism](https://prismsdk.dev)** — Cross-platform Rust UI framework — write once in Rust, ship real native views on iOS, Android & macOS and SSR HTML on the web (no WebView, no WASM) [![crates.io](https://img.shields.io/crates/v/prismsdk?style=flat-square)](https://crates.io/crates/prismsdk)
 - 🔌 **[MyMCPs](https://github.com/0xtlt/MyMCPs)** — Self-hosted MCP gateway for managing servers, credentials, access tokens & analytics through one secure endpoint
 - 📄 **[md2pdf](https://github.com/0xtlt/md2pdf)** — Fast Rust Markdown-to-PDF converter with pagination, images, tables, Mermaid diagrams & syntax highlighting [![release](https://img.shields.io/github/v/release/0xtlt/md2pdf?style=flat-square)](https://github.com/0xtlt/md2pdf/releases) [![homebrew](https://img.shields.io/badge/brew-md2pdf-FBB040?style=flat-square&logo=homebrew&logoColor=white)](https://github.com/0xtlt/homebrew-tap)
 - 🛒 **[OpenShop](https://github.com/0xtlt/OpenShop)** — Shopify integration framework for flows, providers, scheduling, retries, logs & embedded admin UIs [![npm](https://img.shields.io/npm/v/openshop?style=flat-square)](https://www.npmjs.com/package/openshop)

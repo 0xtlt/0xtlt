@@ -26,6 +26,7 @@
 
 ## Open Source
 
+- 🔥 **[Forge](https://forge.prismsdk.dev)** — Drop-in Cargo replacement & Rust compiler backend written 100% in Rust with 0 MB of LLVM — shared git worktree cache, smaller binaries & 18+ cross-compile targets [![release](https://img.shields.io/github/v/release/0xtlt/forge?style=flat-square)](https://github.com/0xtlt/forge/releases)
 - 💎 **[Prism](https://prismsdk.dev)** — Cross-platform Rust UI framework — write once in Rust, ship real native views on iOS, Android & macOS and SSR HTML on the web (no WebView, no WASM) [![crates.io](https://img.shields.io/crates/v/prismsdk?style=flat-square)](https://crates.io/crates/prismsdk)
 - 🔌 **[MyMCPs](https://github.com/0xtlt/MyMCPs)** — Self-hosted MCP gateway for managing servers, credentials, access tokens & analytics through one secure endpoint
 - 📄 **[md2pdf](https://github.com/0xtlt/md2pdf)** — Fast Rust Markdown-to-PDF converter with pagination, images, tables, Mermaid diagrams & syntax highlighting [![release](https://img.shields.io/github/v/release/0xtlt/md2pdf?style=flat-square)](https://github.com/0xtlt/md2pdf/releases) [![homebrew](https://img.shields.io/badge/brew-md2pdf-FBB040?style=flat-square&logo=homebrew&logoColor=white)](https://github.com/0xtlt/homebrew-tap)

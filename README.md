@@ -64,14 +64,3 @@
 ### Philosophy
 
 > "Every product should be both functional and elegant. I build for people, not for specs."
-
-<details>
-<summary>Random Facts</summary>
-
-- Self-hosts everything with Coolify — cloud is overrated
-- Fueled by espresso
-- Gym rat — shipping code and lifting weights
-- 125+ public repos and counting
-- Most of my best work is closed source (for now)
-
-</details>

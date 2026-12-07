@@ -4,13 +4,8 @@
 
 ![TypeScript](https://img.shields.io/badge/-TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
 ![Rust](https://img.shields.io/badge/-Rust-000000?style=flat-square&logo=rust&logoColor=white)
-![React](https://img.shields.io/badge/-React-61DAFB?style=flat-square&logo=react&logoColor=black)
-![Node.js](https://img.shields.io/badge/-Node.js-339933?style=flat-square&logo=node.js&logoColor=white)
-![AdonisJS](https://img.shields.io/badge/-AdonisJS-5A45FF?style=flat-square&logo=adonisjs&logoColor=white)
 ![Shopify](https://img.shields.io/badge/-Shopify-7AB55C?style=flat-square&logo=shopify&logoColor=white)
-![Tailwind](https://img.shields.io/badge/-Tailwind-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white)
-![Claude Code](https://img.shields.io/badge/-Claude%20Code-D97757?style=flat-square&logo=claude&logoColor=white)
-![Zed](https://img.shields.io/badge/-Zed-084CCF?style=flat-square&logo=zedindustries&logoColor=white)
+![AdonisJS](https://img.shields.io/badge/-AdonisJS-5A45FF?style=flat-square&logo=adonisjs&logoColor=white)
 
 > I build products with taste. Shopify agency by day, fintech & AI tools by night.
 
@@ -56,10 +51,6 @@
 - **Scaling Blackswan** — shipping premium Shopify experiences for luxury & lifestyle brands
 - **Shipping Rust tools** — from Markdown-to-PDF and macOS utilities to Bluetooth/ALSA-to-AirPlay bridges
 - **Exploring agent infrastructure** — self-hosting MCPs and building AI-native developer workflows
-
-## GitHub Activity
-
-![GitHub Contribution Graph](https://ghchart.rshah.org/0xtlt)
 
 ## Connect
 
